@@ -69,9 +69,9 @@ export default function App() {
                 <span className="text-xs text-white/50 mt-2 uppercase tracking-widest font-bold">*Papo de mudança de vida!*</span>
               </div>
 
-              <button className="w-full md:w-auto bg-[#00FF00] text-black px-8 py-6 text-xl font-black uppercase tracking-tight hover:scale-105 transition-transform hover:bg-[#00FF00]/90 shadow-[0_0_30px_rgba(0,255,0,0.3)]">
+              <a href="https://pay.kiwify.com.br/C0rk0OQ" target="_blank" rel="noopener noreferrer" className="w-full md:w-auto bg-[#00FF00] text-black px-8 py-6 text-xl font-black uppercase tracking-tight hover:scale-105 transition-transform hover:bg-[#00FF00]/90 shadow-[0_0_30px_rgba(0,255,0,0.3)] text-center flex items-center justify-center">
                 QUERO MINHA LIBERDADE
-              </button>
+              </a>
             </div>
           </div>
 
@@ -230,12 +230,12 @@ export default function App() {
             <h3 className="text-[#00FF00] font-black uppercase text-2xl tracking-tighter mb-2">Acesso Imediato</h3>
             <p className="text-white/60 text-sm mb-6">O login e a senha chegam no seu email em 10 segundos.</p>
             
-            <button className="w-full bg-[#00FF00] text-black px-6 py-5 text-xl font-black uppercase tracking-tight hover:scale-105 transition-transform flex justify-center items-center gap-3">
+            <a href="https://pay.kiwify.com.br/C0rk0OQ" target="_blank" rel="noopener noreferrer" className="w-full bg-[#00FF00] text-black px-6 py-5 text-xl font-black uppercase tracking-tight hover:scale-105 transition-transform flex justify-center items-center gap-3">
               DESTRAVAR AGORA
               <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="3">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
               </svg>
-            </button>
+            </a>
             <div className="mt-4 flex items-center justify-center gap-2 text-white/40 text-xs font-bold uppercase tracking-widest">
               <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
