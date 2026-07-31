@@ -1,0 +1,8 @@
+{
+  "name": "AI Freelance Pro",
+  "description": "Página de vendas de alta conversão para curso de IA e Freelance",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
